@@ -1,0 +1,57 @@
+DevelopersHub Corporation — Internal Knowledge Base (Sample Custom Corpus)
+===========================================================================
+
+[Document 1: Company Overview]
+DevelopersHub Corporation is a technology training and product company that runs
+AI/ML, web development, and data science internship programs. The internship
+program runs for 6 to 8 weeks and is fully remote. Interns are organized into
+small cohorts of 10-15 people, each supported by a mentor who hosts weekly
+check-in calls.
+
+[Document 2: AI/ML Internship Structure]
+The AI/ML Engineering Internship requires interns to complete at least 3 out of
+5 advanced tasks. The tasks cover transformer fine-tuning, scikit-learn ML
+pipelines, multimodal learning, retrieval-augmented chatbots, and LLM-based
+ticket tagging. Each completed task must be submitted as a GitHub repository
+with a README describing the objective, methodology, and results, and the repo
+link must be submitted via Google Classroom.
+
+[Document 3: Submission Requirements]
+Every task submission must include a Jupyter notebook or script with a clear
+problem statement, dataset loading and preprocessing steps, model training,
+evaluation using relevant metrics, visualizations where applicable, and a final
+summary of insights. Code should be clearly structured and commented. The
+GitHub repository should have a descriptive name and a README.md covering the
+objective, methodology, and key results.
+
+[Document 4: Recommended Datasets]
+For the BERT news classification task, interns are pointed to the AG News
+dataset on Hugging Face. For the churn prediction pipeline, the Telco Customer
+Churn dataset is recommended. For the multimodal housing price task, the
+"House Prices and Images (SoCal)" dataset on Kaggle (by ted8080) is recommended
+because it pairs tabular fields like bedrooms, bathrooms, and square footage
+with a matching listing photo for each property.
+
+[Document 5: Tools and Technologies]
+Interns are expected to gain hands-on experience with Hugging Face Transformers,
+scikit-learn, LangChain, Streamlit, Gradio, convolutional neural networks (CNNs),
+joblib for model export, and large language models (LLMs) more broadly. Final
+deployments are typically built with Streamlit or Gradio so the model or chatbot
+can be interacted with through a simple web interface.
+
+[Document 6: Context-Aware Chatbot Task]
+The context-aware chatbot task asks interns to build a conversational system
+that remembers prior turns in a conversation and retrieves relevant information
+from an external knowledge base using Retrieval-Augmented Generation (RAG). The
+chatbot should embed a custom document corpus into a searchable vector store,
+retrieve the most relevant passages for each new user question, and combine
+those passages with the recent conversation history before generating an
+answer. The final chatbot should be deployed with Streamlit.
+
+[Document 7: Evaluation Philosophy]
+Across all five tasks, DevelopersHub emphasizes production-readiness over pure
+experimentation: pipelines should be reusable (e.g. exported with joblib),
+results should be reported with appropriate metrics (accuracy/F1 for
+classification, MAE/RMSE for regression), and deliverables should be presented
+in a way a new team member could understand and reproduce without additional
+explanation from the original author.
