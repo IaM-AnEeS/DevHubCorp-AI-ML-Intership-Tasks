@@ -5,3 +5,16 @@ matplotlib
 seaborn
 scikit-learn
 yfinance
+transformers  
+torch 
+gradio 
+accelerate
+datasets==2.20.0 
+huggingface_hub==0.23.0 
+fsspec==2024.2.0
+torchvision
+torch
+pillow
+tqdm
+tensorflow
+keras
